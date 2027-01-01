@@ -1378,6 +1378,13 @@ h1 em {
   letter-spacing: 0.1em;
 }
 
+.footer-badge {
+  background: var(--surface);
+  border: var(--border-thin);
+  padding: 4px 10px;
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
 .footer-dot {
   padding: 0 6px;
   color: var(--signal);
