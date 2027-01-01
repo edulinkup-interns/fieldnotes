@@ -360,6 +360,14 @@ input:focus-visible,
   padding: 4px 10px;
 }
 
+.reading-status[data-status="in-progress"] {
+  background: var(--accent);
+}
+
+.reading-status[data-status="completed"] {
+  background: var(--success);
+}
+
 .avatar {
   width: 34px;
   height: 34px;
@@ -1128,6 +1136,10 @@ h1 em {
   border: var(--border);
   border-left: 10px solid var(--success);
   box-shadow: var(--shadow);
+}
+
+.quiz-result[data-outcome="failed"] {
+  border-left-color: var(--signal);
 }
 
 .quiz-result h2 {

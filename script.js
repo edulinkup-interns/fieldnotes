@@ -181,11 +181,17 @@
     if (view === 'certificate') renderCertificate();
     if (view === 'assessment') renderQuiz();
 
-    $('#reading-status').textContent = state.passed
+    const statusEl = $('#reading-status');
+    statusEl.textContent = state.passed
       ? 'COURSE COMPLETED'
       : state.learner
         ? 'IN PROGRESS'
         : 'NOT STARTED';
+    statusEl.dataset.status = state.passed
+      ? 'completed'
+      : state.learner
+        ? 'in-progress'
+        : 'not-started';
 
     window.scrollTo({
       top: 0,
@@ -505,6 +511,7 @@
     if (!result) return;
 
     result.hidden = false;
+    result.dataset.outcome = state.passed ? 'passed' : 'failed';
 
     const score = Number.isInteger(state.score)
       ? state.score
