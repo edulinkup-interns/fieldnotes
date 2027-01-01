@@ -14,7 +14,7 @@ Fieldnotes takes learners through three short lessons, followed by a five-questi
 - Progress saved in browser local storage
 - Option to retake the assessment
 - Downloadable PDF certificate with a unique 12-character key
-- Responsive layout
+- Responsive Neo-Brutalist UI with Space Grotesk & Space Mono typography, sharp borders, and hard offset shadows
 
 ## Lessons
 
