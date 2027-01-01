@@ -32,6 +32,11 @@ html {
   scroll-behavior: smooth;
 }
 
+::selection {
+  background: var(--accent);
+  color: var(--ink);
+}
+
 body {
   margin: 0;
   background-color: var(--paper);
